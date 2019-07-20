@@ -12,4 +12,4 @@ Printers:
 * Anet A6  
 * Anet A6  
   
-[[my internal link|internal-ref]]
+[[Ender-3|Creality Ender-3]]
