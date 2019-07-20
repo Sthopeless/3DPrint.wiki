@@ -2,7 +2,7 @@ Welcome to the 3DPrint wiki!
 
 Printers:
 
-* Ender-3  
+* [[Ender-3|Creality Ender-3]]  
 * AM8  
 * Prusa Bear MK3 24V  
 * Prusa Bear MK3 12V  
@@ -12,4 +12,3 @@ Printers:
 * Anet A6  
 * Anet A6  
   
-[[Ender-3|Creality Ender-3]]
