@@ -3,9 +3,10 @@
 _**Features:**_
 * SKR PRO
 * X/Y TMC2209 UART [No EndStops]
-* Z/E0 TMC2209 UART
+* Z/E TMC2208 UART
 * BLTouch
 * Diamond Hotend
+* 3x BMG Bondtech Extruder (BIQU)
 
   
 __  
