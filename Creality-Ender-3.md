@@ -4,7 +4,8 @@ _**Features:**_
 * SKR v1.3
 * TMC2208 UART
 * BLTouch
-* Extruder MK8 Metal
+* Extruder Metal
+* Re-Do Wiring to fit SKR v1.3 plugs
   
 __  
 **_Printed Parts:_**  
